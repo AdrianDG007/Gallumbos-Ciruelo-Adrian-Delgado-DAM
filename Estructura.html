@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallumbos Ciruelo</title>
+    <link rel="stylesheet" href="Presentacios.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="assets/Logo de Gallumbos Ciruelo.png" alt="Logo Gallumbos Ciruelo" class="logo">
+            <div>
+                <h1>Gallumbos Ciruelo</h1>
+                <p class="eslogan"><strong>Comodidad que se lleva por dentro</strong></p>
+            </div>
+            <img src="assets/Logo de Gallumbos Ciruelo.png" alt="Logo Gallumbos Ciruelo" class="logo">
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#coleccion">Colección</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="inicio" class="inicio">
+            <h2>Bienvenido a Gallumbos Ciruelo</h2>
+            <p>La linea de ropa interior masculina, donde 
+            <strong>comodidad</strong> con <strong>nuestras Raices</strong>.</p>
+        </section>
+
+        <section id="sobre-nosotros">
+            <h2>Sobre Gallumbos Ciruelo</h2>
+            <p>Gallumbos Ciruelo es una marca de ropa interior masculina que combina <strong>comodidad</strong>
+             y <strong>nuestro productos nacionales</strong>. 
+            Dirigida a hombres que buscan calidad y diseño ergonómico.
+            Diferenciados por nuestra atención al detalle haciendonos una de las mejores empresas a la hora de usar
+            <strong>algodón 100% natural</strong>.
+            </p>
+        </section>
+        <section id="productos">
+            <h2>Nuestra Colección</h2>
+            <div class="productos-container">
+                <article class="producto">
+                    <img src="assets/Calzones-Clasicos.png" alt="Modelo Clásico">
+                    <h3>Clásico</h3>
+                    <p> 
+                        Los clasicos de siempre, algodón suave y resistente.
+                        <strong>De nuestras raices</strong> y <strong>clasicos</strong>
+                        a lo mas importante.
+                    </p>
+                    
+                    <p class="precio">3x15€</p>
+                </article>
+                <article class="producto">
+                    <img src="assets/Calzones-Sport.png" alt="Modelo Deportivo">
+                    <h3> Deportivo</h3>
+                    <p>Ideal para deportistas de elite, con ajuste ergonómico.
+                    <strong>Antirrozaduras</strong> o <strong>incomodidasdes</strong><br>
+                    gracias a sus costuras invisibles.
+                    </p>
+                    <p class="precio">3x18€</p>
+                </article>
+                <article class="producto">
+                    <img src="assets/Calzones-Premium.png" alt="Modelo Premium">
+                    <h3>Premium</h3>
+                    <p>Lo mas lujoso con hecho con el <strong>mejor</strong> algodón recolectado
+                        en españa hechos con <strong> el maximo detalle</strong>
+                        junto al algodón 100% orgánico es lo mejor para los mejores
+                    </p>
+                    <p class="precio">3x25€</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Sección destacada -->
+        <section class="destacada">
+            <h2>Ventaja de la Marca</h2>
+            <p>Algodón 100% natural, diseño ergonómico y fabricado en España.</p>
+        </section>
+
+        <!-- Formulario de contacto -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="consulta">Tipo de consulta:</label>
+                <select id="consulta" name="consulta">
+                    <option value="producto">Producto</option>
+                    <option value="pedido">Pedido</option>
+                    <option value="otros">Otros</option>
+                </select>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; <span id="year">2026</span> Gallumbos Ciruelo. Todos los derechos reservados.</p>
+        <p><a href="#inicio">Volver al inicio</a></p>
+        <p>Autor: Adrian Delgado</p>
+    </footer>
+
+  
+</body>
+</html>
